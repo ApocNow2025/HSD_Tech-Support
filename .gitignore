@@ -1,0 +1,13 @@
+.DS_Store
+*.xcuserstate
+xcuserdata/
+*.xcuserdata/
+
+# Swift/Xcode
+DerivedData/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcuserdatad/
+*.xcworkspace/xcuserdata/
